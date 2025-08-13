@@ -32,7 +32,26 @@ async function saveAnalyticsData(events: StoredAnalyticsEvent[]): Promise<void> 
 
 export async function POST(request: NextRequest) {
   try {
-    const event: AnalyticsEvent = await request.json();
+    // Check if the request has a body
+    const body = await request.text();
+    if (!body || body.trim() === '') {
+      console.error('Empty request body');
+      return NextResponse.json({ error: 'Empty request body' }, { status: 400 });
+    }
+
+    let event: AnalyticsEvent;
+    try {
+      event = JSON.parse(body);
+    } catch (jsonError) {
+      console.error('Invalid JSON in request body:', jsonError, 'Body:', body);
+      return NextResponse.json({ error: 'Invalid JSON in request body' }, { status: 400 });
+    }
+
+    // Validate required fields
+    if (!event.type || !event.data || !event.data.userAgent || typeof event.data.timestamp !== 'number') {
+      console.error('Missing required fields in analytics event:', event);
+      return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
+    }
     
     // Load existing data
     const existingEvents = await loadAnalyticsData();

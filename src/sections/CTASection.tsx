@@ -30,13 +30,13 @@ export default function CTASection() {
               href={links.primary.contact}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-8 py-4 rounded-full text-lg font-semibold flex items-center space-x-2 group cursor-pointer"
+              className="px-6 sm:px-8 py-4 rounded-full text-base sm:text-lg font-semibold flex items-center justify-center space-x-2 sm:space-x-3 group cursor-pointer min-w-[200px] sm:min-w-[240px]"
               style={{ background: '#c1ff72', color: '#000' }}
               whileHover={{ scale: 1.02, y: -1 }}
               whileTap={{ scale: 0.98 }}
             >
               <span>Start Free Trial</span>
-              <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform" />
             </motion.a>
             
             <StarBorder

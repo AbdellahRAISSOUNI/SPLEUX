@@ -150,9 +150,9 @@ export default function HeroSection() {
                   </div>
                   
                   {/* Premium Text Animation */}
-                  <span className="relative z-20 flex items-center justify-center">
+                  <span className="relative z-20 flex items-center justify-center space-x-2 sm:space-x-3">
                     <span className="transition-all duration-300 group-hover:text-shadow-sm">Start Trading Now</span>
-                    <ArrowRight className="ml-3 w-5 h-5 transition-all duration-300 group-hover:translate-x-0.5" />
+                    <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 transition-all duration-300 group-hover:translate-x-0.5" />
                   </span>
                   
                   {/* Elegant Drop Shadow */}

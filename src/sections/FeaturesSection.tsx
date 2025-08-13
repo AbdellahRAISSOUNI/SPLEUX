@@ -215,7 +215,7 @@ export default function FeaturesSection() {
                     href="http://t.me/spleuxcontact"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-8 py-4 rounded-2xl font-semibold cursor-pointer border border-gray-600 hover:border-gray-500 transition-all duration-300"
+                    className="px-6 sm:px-8 py-4 rounded-2xl font-semibold cursor-pointer border border-gray-600 hover:border-gray-500 transition-all duration-300 flex items-center justify-center space-x-2 sm:space-x-3 min-w-[180px] sm:min-w-[200px]"
                     style={{ 
                       background: 'linear-gradient(135deg, rgba(193, 255, 114, 0.1) 0%, rgba(193, 255, 114, 0.05) 100%)',
                       color: '#c1ff72'
@@ -223,10 +223,8 @@ export default function FeaturesSection() {
                 whileHover={{ scale: 1.02, y: -1 }}
                 whileTap={{ scale: 0.98 }}
               >
-                    <div className="flex items-center space-x-3">
-                      <ArrowRight className="w-5 h-5" />
-                      <span>Start Free Trial</span>
-                    </div>
+                    <span>Start Free Trial</span>
+                    <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5" />
               </motion.a>
                 </motion.div>
 

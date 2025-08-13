@@ -94,7 +94,7 @@ export default function AdminPage() {
     }
   };
 
-  // Check if user is already logged in
+    // Check if user is already logged in
   useEffect(() => {
     const token = localStorage.getItem('admin_token');
     if (token) {
@@ -107,15 +107,15 @@ export default function AdminPage() {
       })
       .then(res => res.json())
              .then(data => {
-         if (data.user) {
-           setUser(data.user);
-           loadFreshContent(); // Load fresh content after login
-           loadAnalytics(); // Load analytics after login
-         } else {
-           localStorage.removeItem('admin_token');
-         }
-         setLoading(false);
-       })
+        if (data.user) {
+          setUser(data.user);
+          loadFreshContent(); // Load fresh content after login
+          loadAnalytics(); // Load analytics after login
+        } else {
+          localStorage.removeItem('admin_token');
+        }
+        setLoading(false);
+      })
       .catch((error) => {
         console.error('Token verification failed:', error);
         localStorage.removeItem('admin_token');
@@ -125,6 +125,17 @@ export default function AdminPage() {
       setLoading(false);
     }
   }, []);
+
+  // Auto-refresh analytics every 30 seconds when user is logged in and statistics tab is active
+  useEffect(() => {
+    if (!user || activeTab !== 'statistics') return;
+
+    const interval = setInterval(() => {
+      loadAnalytics();
+    }, 30000); // Refresh every 30 seconds
+
+    return () => clearInterval(interval);
+  }, [user, activeTab]);
 
   const handleLogout = () => {
     localStorage.removeItem('admin_token');
@@ -150,25 +161,32 @@ export default function AdminPage() {
          setContentLoading(false);
    };
 
-   const loadAnalytics = async () => {
-     setAnalyticsLoading(true);
-     try {
-       const token = localStorage.getItem('admin_token');
-       const response = await fetch('/api/analytics/stats', {
-         headers: { 
-           'Authorization': `Bearer ${token}`,
-           'Cache-Control': 'no-cache' 
-         }
-       });
-       if (response.ok) {
-         const analyticsData = await response.json();
-         setAnalytics(analyticsData);
-       }
-     } catch (error) {
-       console.error('Error loading analytics:', error);
-     }
-     setAnalyticsLoading(false);
-   };
+     const loadAnalytics = async () => {
+    setAnalyticsLoading(true);
+    try {
+      const token = localStorage.getItem('admin_token');
+      const response = await fetch('/api/analytics/stats', {
+        headers: { 
+          'Authorization': `Bearer ${token}`,
+          'Cache-Control': 'no-cache' 
+        }
+      });
+      if (response.ok) {
+        const analyticsData = await response.json();
+        setAnalytics(analyticsData);
+      } else {
+        console.error('Failed to load analytics:', response.status, response.statusText);
+        if (response.status === 401) {
+          // Token expired, redirect to login
+          localStorage.removeItem('admin_token');
+          setUser(null);
+        }
+      }
+    } catch (error) {
+      console.error('Error loading analytics:', error);
+    }
+    setAnalyticsLoading(false);
+  };
 
   const handleSave = async () => {
     setSaving(true);
@@ -393,7 +411,7 @@ export default function AdminPage() {
 
       {/* Header */}
       <header className="border-b border-border/50 bg-card/80 sticky top-0 z-50 backdrop-blur-xl shadow-sm">
-        <div className="container-responsive py-4">
+        <div className="container-responsive py-8 px-8">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-4">
               <div className="relative w-12 h-12">
@@ -476,11 +494,11 @@ export default function AdminPage() {
         </div>
       </header>
 
-      <div className="container-responsive py-6 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 lg:gap-8">
+             <div className="container-responsive py-12 px-8 relative z-10">
+         <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 lg:gap-8">
           {/* Sidebar */}
           <div className="lg:col-span-1">
-            <div className="lg:sticky lg:top-24">
+            <div className="lg:sticky lg:top-32">
                              {/* Mobile tabs */}
                <div className="lg:hidden mb-6">
                  <div className="bg-card/80 backdrop-blur-xl border border-border/50 rounded-2xl p-2 shadow-lg">
@@ -548,7 +566,7 @@ export default function AdminPage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.3 }}
-                             className="bg-card/80 backdrop-blur-xl rounded-2xl border border-border/50 p-6 lg:p-8 shadow-xl"
+                             className="bg-card/80 backdrop-blur-xl rounded-2xl border border-border/50 p-8 lg:p-10 shadow-xl"
              >
                {activeTab === 'statistics' && (
                  <StatisticsView analytics={analytics} loading={analyticsLoading} onRefresh={loadAnalytics} />
@@ -1183,21 +1201,40 @@ function StatisticsView({ analytics, loading, onRefresh }: {
     return (
       <div className="space-y-6">
         <div className="flex items-center justify-between">
-          <h2 className="text-xl font-semibold">Website Analytics</h2>
+          <div>
+            <h2 className="text-xl font-semibold">Website Analytics</h2>
+            <p className="text-sm text-muted-foreground">Real-time analytics from actual user interactions</p>
+          </div>
           <motion.button
             onClick={onRefresh}
-            className="flex items-center space-x-2 px-4 py-2 bg-primary text-primary-foreground rounded-xl font-medium"
-            whileHover={{ scale: 1.02 }}
-            whileTap={{ scale: 0.98 }}
+            disabled={loading}
+            className="flex items-center space-x-2 px-4 py-2 bg-primary text-primary-foreground rounded-xl font-medium disabled:opacity-50"
+            whileHover={{ scale: loading ? 1 : 1.02 }}
+            whileTap={{ scale: loading ? 1 : 0.98 }}
           >
-            <RefreshCw className="w-4 h-4" />
+            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin' : ''}`} />
             <span>Load Analytics</span>
           </motion.button>
         </div>
         <div className="text-center py-12">
           <BarChart3 className="w-16 h-16 text-muted-foreground mx-auto mb-4" />
-          <p className="text-muted-foreground">No analytics data available</p>
-          <p className="text-sm text-muted-foreground mt-2">Click &quot;Load Analytics&quot; to fetch data</p>
+          <p className="text-muted-foreground">No analytics data available yet</p>
+          <p className="text-sm text-muted-foreground mt-2">
+            Analytics will start appearing when users interact with your website
+          </p>
+          <div className="mt-6 bg-card/50 rounded-xl p-6 text-left max-w-md mx-auto">
+            <h4 className="font-semibold mb-3">What we track:</h4>
+            <ul className="text-sm text-muted-foreground space-y-2">
+              <li>• Page views and unique visitors</li>
+              <li>• Button clicks and user interactions</li>
+              <li>• External link clicks</li>
+              <li>• Section views and engagement</li>
+              <li>• Device types and referrers</li>
+            </ul>
+            <p className="text-xs text-muted-foreground mt-4">
+              All data is collected from real user interactions only.
+            </p>
+          </div>
         </div>
       </div>
     );
@@ -1276,13 +1313,61 @@ function StatisticsView({ analytics, loading, onRefresh }: {
     );
   };
 
+  // Check if analytics data exists but is essentially empty
+  const hasRealData = analytics.pageViews.total > 0 || analytics.buttonClicks.total > 0 || analytics.visitors.total > 0;
+
+  if (!hasRealData) {
+    return (
+      <div className="space-y-6">
+        <div className="flex items-center justify-between">
+          <div>
+            <h2 className="text-xl font-semibold">Website Analytics</h2>
+            <p className="text-sm text-muted-foreground">Waiting for real user data...</p>
+          </div>
+          <motion.button
+            onClick={onRefresh}
+            disabled={loading}
+            className="flex items-center space-x-2 px-4 py-2 bg-primary text-primary-foreground rounded-xl font-medium disabled:opacity-50"
+            whileHover={{ scale: loading ? 1 : 1.02 }}
+            whileTap={{ scale: loading ? 1 : 0.98 }}
+          >
+            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin' : ''}`} />
+            <span>Refresh</span>
+          </motion.button>
+        </div>
+        <div className="text-center py-12">
+          <BarChart3 className="w-16 h-16 text-muted-foreground mx-auto mb-4" />
+          <p className="text-muted-foreground">No real user data yet</p>
+          <p className="text-sm text-muted-foreground mt-2">
+            Share your website to start collecting analytics data
+          </p>
+          <div className="mt-6 bg-card/50 rounded-xl p-4 text-left max-w-sm mx-auto">
+            <p className="text-sm text-muted-foreground">
+              Analytics will show real data from user interactions like page views, 
+              button clicks, and navigation patterns.
+            </p>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h2 className="text-xl font-semibold">Website Analytics</h2>
+          <div className="flex items-center space-x-3">
+            <h2 className="text-xl font-semibold">Website Analytics</h2>
+            <div className="flex items-center space-x-2">
+              <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
+              <span className="text-xs text-green-500 font-medium">Live</span>
+            </div>
+          </div>
           <p className="text-sm text-muted-foreground">
             Last updated: {new Date(analytics.lastUpdated).toLocaleString()}
+          </p>
+          <p className="text-xs text-muted-foreground mt-1">
+            Auto-refreshes every 30 seconds • Real user data only
           </p>
         </div>
         <motion.button
@@ -1293,7 +1378,7 @@ function StatisticsView({ analytics, loading, onRefresh }: {
           whileTap={{ scale: loading ? 1 : 0.98 }}
         >
           <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin' : ''}`} />
-          <span>Refresh</span>
+          <span>Refresh Now</span>
         </motion.button>
       </div>
 
@@ -1392,12 +1477,7 @@ function StatisticsView({ analytics, loading, onRefresh }: {
       </div>
 
       {/* Top Lists */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <TopItemsList
-          title="Most Visited Pages"
-          items={analytics.pageViews.pages}
-          icon={EyeIcon}
-        />
+      <div className="grid grid-cols-1 lg:grid-cols-1 gap-6">
         <TopItemsList
           title="Most Clicked Buttons"
           items={analytics.buttonClicks.buttons}

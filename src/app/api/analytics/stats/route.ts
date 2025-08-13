@@ -38,6 +38,12 @@ async function loadAnalyticsData(): Promise<StoredAnalyticsEvent[]> {
 function isWithinPeriod(timestamp: number, days: number): boolean {
   const now = Date.now();
   const periodStart = now - (days * 24 * 60 * 60 * 1000);
+  
+  // Handle invalid timestamps (future dates or extremely old dates)
+  if (timestamp > now + (24 * 60 * 60 * 1000) || timestamp < (now - (365 * 24 * 60 * 60 * 1000))) {
+    return false; // Ignore events with invalid timestamps
+  }
+  
   return timestamp >= periodStart;
 }
 

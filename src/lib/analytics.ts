@@ -71,11 +71,22 @@ class AnalyticsManager {
     if (!this.isClient) return;
     
     try {
-      await fetch('/api/analytics/track', {
+      // Validate event before sending
+      if (!event.type || !event.data || !event.data.userAgent || typeof event.data.timestamp !== 'number') {
+        console.error('Invalid analytics event:', event);
+        return;
+      }
+
+      const response = await fetch('/api/analytics/track', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(event)
       });
+
+      if (!response.ok) {
+        const errorData = await response.text();
+        console.error('Analytics tracking failed:', response.status, errorData);
+      }
     } catch (error) {
       console.error('Analytics tracking failed:', error);
     }

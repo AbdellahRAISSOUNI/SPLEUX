@@ -1,590 +1,62 @@
 [
   {
-    "type": "page_view",
-    "data": {
-      "page": "/",
-      "timestamp": 1754086945125,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1754086948037qk9ek6icc",
-    "deviceType": "desktop"
-  },
-  {
     "type": "section_view",
     "data": {
-      "sectionName": "Unknown Section",
-      "timestamp": 1754086945270,
+      "sectionName": "Hero",
+      "timestamp": 1755114194564,
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
       "referrer": "",
       "pathname": "/"
     },
-    "id": "175408694810925xl7amtm",
+    "id": "17551141959812zhvy0rnd",
     "deviceType": "desktop"
   },
   {
     "type": "page_view",
     "data": {
       "page": "/",
-      "timestamp": 1754087173346,
+      "timestamp": 1755114194513,
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
       "referrer": "",
       "pathname": "/"
     },
-    "id": "1754087173864hrnlgtdvu",
+    "id": "1755114196040ks14706r2",
     "deviceType": "desktop"
   },
   {
     "type": "section_view",
     "data": {
-      "sectionName": "Section",
-      "timestamp": 1754087173449,
+      "sectionName": "Testimonials",
+      "timestamp": 1755114213241,
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
       "referrer": "",
       "pathname": "/"
     },
-    "id": "17540871740875s354oa74",
+    "id": "1755114213572xmg2l2b1w",
     "deviceType": "desktop"
   },
   {
     "type": "section_view",
     "data": {
-      "sectionName": "Unknown Section",
-      "timestamp": 1754087173450,
+      "sectionName": "FAQ",
+      "timestamp": 1755114213287,
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
       "referrer": "",
       "pathname": "/"
     },
-    "id": "1754087174153ouorn9gc0",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "button_click",
-    "data": {
-      "buttonText": "EN",
-      "timestamp": 1754087728073,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1754087728411h6rfi9oap",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "button_click",
-    "data": {
-      "buttonText": "EspañolEspañolES",
-      "timestamp": 1754087730888,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1754087731839m5akqv5xe",
+    "id": "1755114213648wblugkxg5",
     "deviceType": "desktop"
   },
   {
     "type": "section_view",
     "data": {
-      "sectionName": "Section",
-      "timestamp": 1754087742634,
+      "sectionName": "CTA",
+      "timestamp": 1755114213313,
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
       "referrer": "",
       "pathname": "/"
     },
-    "id": "1754087742987ig01853qx",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "button_click",
-    "data": {
-      "buttonText": "ES",
-      "timestamp": 1754087744215,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1754087744553bwo6ditht",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "button_click",
-    "data": {
-      "buttonText": "DeutschDeutschDE",
-      "timestamp": 1754087745533,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1754087745858urhr43e6k",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "button_click",
-    "data": {
-      "buttonText": "DE",
-      "timestamp": 1754087748160,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1754087748504qj4zyckdh",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "button_click",
-    "data": {
-      "buttonText": "EnglishEnglishEN",
-      "timestamp": 1754087749104,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1754087749426sb7knafby",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "page_view",
-    "data": {
-      "page": "/",
-      "timestamp": 1754087808079,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1754087808973jun7faddx",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1754087808233,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "175408780916823v9jyv5x",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Unknown Section",
-      "timestamp": 1754087808235,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1754087809206b3lky8yzj",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "page_view",
-    "data": {
-      "page": "/",
-      "timestamp": 1754087862188,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1754087862737ky890ert7",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1754087862255,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1754087862835ebaxarswc",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Unknown Section",
-      "timestamp": 1754087862257,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "17540878628875rnil1ov6",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Unknown Section",
-      "timestamp": 1755104832759,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755104834438b72gbv3x7",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755104832758,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755104834504fuhdwi8co",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "page_view",
-    "data": {
-      "page": "/",
-      "timestamp": 1755104832602,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755104834544545khecwj",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105451162,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105453102musbkysjg",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Unknown Section",
-      "timestamp": 1755105451162,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105453170y5zd169z8",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105465330,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105465678a5vfjyfip",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105465330,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105465703d2axzyxkk",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105465419,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105465887v13a7haor",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105465472,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105465967d655nltzx",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105465472,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105465993bnu3gs6uc",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105466729,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105467344zyaceqv2y",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105466729,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105467387x3uaay7xz",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105466761,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105467516xp72lj7dr",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105466761,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105467590y7oyipsrk",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105466797,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105467711lujb25137",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105466797,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105467761cu1zzegfw",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105466963,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105468058lwmlyitkn",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Unknown Section",
-      "timestamp": 1755105466964,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105468094wik5v3myd",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "page_view",
-    "data": {
-      "page": "/",
-      "timestamp": 1755105530022,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105531047gg12rdope",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Unknown Section",
-      "timestamp": 1755105530144,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "17551055314960qrrckdm8",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755105530140,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755105531521oiy2lwjsp",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Unknown Section",
-      "timestamp": 1755106113332,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "http://localhost:3000/",
-      "pathname": "/"
-    },
-    "id": "1755106114440xe0er1vlx",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755106113331,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "http://localhost:3000/",
-      "pathname": "/"
-    },
-    "id": "17551061144692g4fydui4",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Unknown Section",
-      "timestamp": 1755106318816,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "http://localhost:3000/",
-      "pathname": "/"
-    },
-    "id": "175510632166497etpnrsl",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755106318816,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "http://localhost:3000/",
-      "pathname": "/"
-    },
-    "id": "1755106321923rvt5uvaup",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "page_view",
-    "data": {
-      "page": "/",
-      "timestamp": 1755106318740,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "http://localhost:3000/",
-      "pathname": "/"
-    },
-    "id": "17551063219786qkgp1rbh",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "page_view",
-    "data": {
-      "page": "/",
-      "timestamp": 1755106364868,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755106367643ya3v5de1a",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755106364983,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755106367706nimh7ctvr",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Unknown Section",
-      "timestamp": 1755106364984,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755106367754rguib36qz",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Section",
-      "timestamp": 1755106368022,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755106368637v1r2oqahr",
-    "deviceType": "desktop"
-  },
-  {
-    "type": "section_view",
-    "data": {
-      "sectionName": "Unknown Section",
-      "timestamp": 1755106368023,
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0",
-      "referrer": "",
-      "pathname": "/"
-    },
-    "id": "1755106368687ewtnhlqmx",
+    "id": "1755114213696n9wevbndl",
     "deviceType": "desktop"
   }
 ]
