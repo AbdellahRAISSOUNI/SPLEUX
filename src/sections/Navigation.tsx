@@ -43,10 +43,10 @@ export default function Navigation() {
           </div>
 
           <div className="flex items-center space-x-3">
-            {/* Desktop Language Selector */}
-            <div className="hidden lg:block">
+            {/* Desktop Language Selector - Hidden */}
+            {/* <div className="hidden lg:block">
               <LanguageSelector />
-            </div>
+            </div> */}
             
             {/* Desktop CTA */}
             <div className="hidden lg:flex items-center space-x-3">
@@ -63,10 +63,10 @@ export default function Navigation() {
               </motion.a>
             </div>
 
-            {/* Mobile Language Selector */}
-            <div className="lg:hidden">
+            {/* Mobile Language Selector - Hidden */}
+            {/* <div className="lg:hidden">
               <LanguageSelector />
-            </div>
+            </div> */}
 
             {/* Mobile Menu Button */}
             <button

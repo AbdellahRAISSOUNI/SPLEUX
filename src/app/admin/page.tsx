@@ -288,7 +288,7 @@ export default function AdminPage() {
                   <motion.div
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    className="bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 text-red-600 dark:text-red-400 px-4 py-3 rounded-xl text-sm flex items-center space-x-2"
+                    className="bg-red-900/20 border border-red-800 text-red-400 px-4 py-3 rounded-xl text-sm flex items-center space-x-2"
                   >
                     <div className="w-2 h-2 bg-red-500 rounded-full" />
                     <span>{loginForm.error}</span>
@@ -1220,7 +1220,7 @@ function StatisticsView({ analytics, loading, onRefresh }: {
           <Icon className="w-5 h-5 text-primary" />
         </div>
         {trend && (
-          <span className="text-xs text-green-600 bg-green-100 dark:bg-green-900/20 px-2 py-1 rounded-full">
+                                  <span className="text-xs text-green-400 bg-green-900/20 px-2 py-1 rounded-full">
             {trend}
           </span>
         )}
@@ -1255,9 +1255,9 @@ function StatisticsView({ analytics, loading, onRefresh }: {
             <div key={item} className="flex items-center justify-between">
               <div className="flex items-center space-x-3">
                 <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs font-medium ${
-                  index === 0 ? 'bg-yellow-100 text-yellow-800 dark:bg-yellow-900/20 dark:text-yellow-400' :
-                  index === 1 ? 'bg-gray-100 text-gray-800 dark:bg-gray-900/20 dark:text-gray-400' :
-                  index === 2 ? 'bg-orange-100 text-orange-800 dark:bg-orange-900/20 dark:text-orange-400' :
+                  index === 0 ? 'bg-yellow-900/20 text-yellow-400' :
+                  index === 1 ? 'bg-gray-900/20 text-gray-400' :
+                  index === 2 ? 'bg-orange-900/20 text-orange-400' :
                   'bg-muted text-muted-foreground'
                 }`}>
                   {index + 1}

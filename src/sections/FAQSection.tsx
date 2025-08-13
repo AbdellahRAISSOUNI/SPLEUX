@@ -17,7 +17,7 @@ const FAQItem = ({ question, answer, index }: { question: string; answer: string
       className="group"
     >
       <div 
-        className="relative overflow-hidden rounded-2xl bg-white/95 dark:bg-card/80 backdrop-blur-sm border border-border/30 dark:border-border/30 hover:border-primary/50 dark:hover:border-primary/50 transition-all duration-300 cursor-pointer"
+                      className="relative overflow-hidden rounded-2xl bg-card/80 backdrop-blur-sm border border-border/30 hover:border-primary/50 transition-all duration-300 cursor-pointer"
         onClick={() => setIsOpen(!isOpen)}
       >
         {/* Sophisticated hover effect */}
